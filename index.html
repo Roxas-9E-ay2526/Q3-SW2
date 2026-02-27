@@ -11,43 +11,37 @@
 
 </head>
 <body>
-    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+    <header class="navbar navbar-expand-sm navbar-dark bg-dark">
     <div class="container-fluid">
-        <a class="navbar-brand" href="javascript:void(0)">Logo</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="mynavbar">
-      <ul class="navbar-nav me-auto">
-        <li class="nav-item">
-          <a class="nav-link" href="javascript:void(0)">Link</a>
-        </li>
-      </ul>
-      <form class="d-flex">
-        <input class="form-control me-2" type="text" placeholder="Search">
-        <button class="btn btn-primary" type="button">Search</button>
-      </form>
+        <a class="navbar-brand" href="javascript:void(0)">Tecknology solutions</a>
+        <form class="d-flex"></form>
+    <button class="btn btn-primary" type="button">Search</button>
     </div>
-  </div>
-</nav>
+    </header><br><br>
 
-<div class="container">
-        <h2>Want a Gaming Laptop?</h2><br><br>
-        <p>Enter your budget and let's find the right one for you!</p>
-        <form action="label">
-            <label for="budget">Budget</label>
-            <input type="number" id="budget" name="budget"><br><br>
+    <main class="container-fluid">
+        <div class="container bg-info rounded mt-5 p-3 text-center">
+            <h1>Find the right laptop for you!</h1>
+            <p class="text-muted">Enter your budget to find the right one!</p>
+            <input type="number" id="budget" class="form-control mx-auto"><br>
 
-             <button type="button" class="btn btn-primary active">Brand & Discount</button>
-             <button type="button" class="btn btn-primary active">Store Location</button>
+            <button class="btn btn-primary" onclick="giveDiscount()">Give Discount & Brand</button>
+            <div id="discountOutput"></div>
 
+            <button class="btn btn-primary" onclick="storeLocal()">Store Locations</button>
+            <div id="storestation"></div>
+            
+            <button class="btn btn-primary" onclick="window.location.reload()">Refresh</button>
+        </div>
 
-        </form>
+        
+    </main>
 
+    <footer class="bg-dark text-white py-3 fixed-bottom text-center">
+        <small>&copy;2026 PC Tech Solutions. All rights reserved</small>
+    </footer>
+    
 
-        <footer class="text-center py-3 bg-dark text-light mt-auto fixed-bottom">
-            &copy;2026 PC TEch Solutions. All rights reserved"
-        </footer>
+    <script src="main.js"></script>
 </body>
-<script src="main.js"></script>
 </html>
